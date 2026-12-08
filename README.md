@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Brandon Rodriguez</h1>
-<h3 align="center">DevOps Engineer | Cloud & Platform Automation | 5+ years</h3>
+<h3 align="center">DevOps Engineer | Cloud & Platform Automation | 9+ years</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/brandonrodriguezfernandez">
@@ -34,7 +34,7 @@
 
 ### 👨‍💻 About Me
 
-- 💼 DevOps Engineer with **5+ years of experience**  
+- 💼 DevOps Engineer with **9+ years of experience**  
 - 🧠 Started as a **UNIX Engineer**, now focused on **Cloud & Platform Engineering**  
 - 🏢 Experience in **DXC, IBM, Citi Bank, VMware**  
 - ⚙️ Specialized in **Infrastructure as Code, Automation & Cloud Operations**  
@@ -71,4 +71,5 @@
 
 - ☸️ **CKA – Certified Kubernetes Administrator**  
 - 🧱 **Terraform Associate – HashiCorp**  
-- ☁️ **AWS Solutions Architect – Associate**
+- ☁️ **AWS Solutions Architect – Associate**  
+- 🤖 **Claude Developer Certified – Anthropic**
